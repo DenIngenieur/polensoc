@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lonen Belgische Politici (2025–2026)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav style="margin-bottom: 18px; display: flex; gap: 12px; flex-wrap: wrap;">
+        <a href="index.html" style="color: #bcccdc; text-decoration: none; font-size: 14px; padding: 6px 12px; border: 1px solid rgba(255,255,255,0.2); border-radius: 6px;">← Overzicht Lonen &amp; Extra's</a>
+        <a href="verantwoordelijkheid.html" style="color: #ffffff; background: rgba(255,255,255,0.16); text-decoration: none; font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 6px;">Ontslag &amp; Politieke Verantwoordelijkheid</a>
+      </nav>
+      <div class="header-top">
+        <div>
+          <span class="badge-year">Peildata 2025 – 2026</span>
+          <h1>Lonen van Belgische Politici</h1>
+          <p class="subtitle">Overzicht van Europese, federale en regionale bezoldigingen, werkelijk geschat netto-inkomen, extra's en cumulatieplafonds.</p>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">Hoogste basisloon (België)</span>
+          <strong class="kpi-value" data-month="€ 22.800 / mnd" data-year="€ 273.600 / jr">€ 22.800 / mnd</strong>
+          <span class="kpi-sub">Vlaams minister-president (bruto)</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Kamerlid (basis + onkosten)</span>
+          <strong class="kpi-value" data-month="ca. € 7.250 / mnd" data-year="ca. € 87.000 / jr">ca. € 7.250 / mnd</strong>
+          <span class="kpi-sub">Geschat werkelijk netto incl. € 2.650 onkosten</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Wettelijk cumulatieplafond (2026)</span>
+          <strong class="kpi-value" data-month="€ 19.785 / mnd" data-year="€ 237.415 / jr">€ 19.785 / mnd</strong>
+          <span class="kpi-sub">Max. 150% van de parlementaire vergoeding</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls-bar" aria-label="Filters en weergave">
+      <div class="filter-group" role="group" aria-label="Filter op bestuursniveau">
+        <button class="filter-btn active" data-filter="all">Alles</button>
+        <button class="filter-btn" data-filter="europees">Europees</button>
+        <button class="filter-btn" data-filter="federaal">Federaal</button>
+        <button class="filter-btn" data-filter="regionaal">Regionaal</button>
+      </div>
+
+      <div class="period-toggle" role="group" aria-label="Kies periode">
+        <button class="period-btn active" data-period="month">Per maand</button>
+        <button class="period-btn" data-period="year">Per jaar</button>
+      </div>
+    </section>
+
+    <section class="card section-block">
+      <div class="section-header">
+        <h2>1. Overzicht basisloon &amp; werkelijk geschat netto-inkomen</h2>
+        <p class="section-note">
+          Het <strong>werkelijk geschat loon</strong> combineert het geschatte nettoloon (na sociale bijdragen en bedrijfsvoorheffing) met de belastingvrije forfaitaire onkosten- en woontoelages.
+        </p>
+      </div>
+
+      <div class="table-responsive">
+        <table id="salary-table">
+          <thead>
+            <tr>
+              <th>Niveau</th>
+              <th>Functie</th>
+              <th class="num-col">Bruto basisloon</th>
+              <th class="num-col highlight-col">Werkelijk loon (netto + onkosten)</th>
+              <th>Toelichting &amp; bron</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Europees -->
+            <tr data-level="europees">
+              <td><span class="tag tag-eu">Europees</span></td>
+              <td><strong>Europarlementslid (MEP)</strong></td>
+              <td class="num-col amount" data-month="€ 10.075" data-year="€ 120.900">€ 10.075</td>
+              <td class="num-col highlight-col amount" data-month="ca. € 11.500 – € 12.800" data-year="ca. € 138.000 – € 153.600">ca. € 11.500 – € 12.800</td>
+              <td>
+                € 7.853 netto na EU-belasting (daarna nog Belgische aanvullende personenbelasting), plus € 4.950/mnd algemene kostenvergoeding (excl. € 350/dag presentiegeld).
+                <a href="https://europa.eu" target="_blank" rel="noopener">Europees Parlement</a>
+              </td>
+            </tr>
+
+            <!-- Federaal -->
+            <tr data-level="federaal">
+              <td><span class="tag tag-fed">Federaal</span></td>
+              <td><strong>Eerste minister</strong></td>
+              <td class="num-col amount" data-month="ca. € 22.500" data-year="ca. € 270.000">ca. € 22.500</td>
+              <td class="num-col highlight-col amount" data-month="ca. € 12.500 – € 13.700" data-year="ca. € 150.000 – € 164.400">ca. € 12.500 – € 13.700</td>
+              <td>
+                Raming ca. € 10.500–€ 11.000 netto + € 1.923,82 woonvergoeding + € 769,53 representatievergoeding per maand.
+                <a href="https://demorgen.be" target="_blank" rel="noopener">De Morgen</a>
+              </td>
+            </tr>
+            <tr data-level="federaal">
+              <td><span class="tag tag-fed">Federaal</span></td>
+              <td><strong>Vicepremier / Federaal minister</strong></td>
+              <td class="num-col amount" data-month="€ 20.787 – € 22.167" data-year="€ 249.447 – € 266.000">€ 20.787 – € 22.167</td>
+              <td class="num-col highlight-col amount" data-month="ca. € 11.300 – € 13.300" data-year="ca. € 135.600 – € 159.600">ca. € 11.300 – € 13.300</td>
+              <td>
+                Raming € 9.000–€ 11.000 netto + € 1.923,82 woonvergoeding + € 384,76 à € 769,53 representatie.
+                <a href="https://hoeveelkost.be" target="_blank" rel="noopener">Hoeveelkost.be</a>
+              </td>
+            </tr>
+            <tr data-level="federaal">
+              <td><span class="tag tag-fed">Federaal</span></td>
+              <td><strong>Federaal parlementslid (Kamer)</strong></td>
+              <td class="num-col amount" data-month="€ 8.991" data-year="€ 107.888">€ 8.991</td>
+              <td class="num-col highlight-col amount" data-month="ca. € 7.150 – € 7.450" data-year="ca. € 85.800 – € 89.400">ca. € 7.150 – € 7.450</td>
+              <td>
+                Ca. € 4.500–€ 4.800 netto wedde + € 2.649,88 belastingvrije onkostenvergoeding (excl. vakantiegeld &amp; eindejaarspremie).
+                <a href="https://dekamer.be" target="_blank" rel="noopener">Statuut De Kamer</a>
+              </td>
+            </tr>
+
+            <!-- Regionaal -->
+            <tr data-level="regionaal">
+              <td><span class="tag tag-reg">Vlaanderen</span></td>
+              <td><strong>Vlaams minister-president</strong></td>
+              <td class="num-col amount" data-month="ca. € 22.800" data-year="ca. € 273.600">ca. € 22.800</td>
+              <td class="num-col highlight-col amount" data-month="ca. € 12.200 – € 13.000" data-year="ca. € 146.400 – € 156.000">ca. € 12.200 – € 13.000</td>
+              <td>
+                Hoogste basisloon van België (ca. € 1.200/mnd boven Vlaams minister), incl. € 1.529 onkosten-/woontoelage per maand.
+                <a href="https://forbes.be" target="_blank" rel="noopener">Forbes België</a>
+              </td>
+            </tr>
+            <tr data-level="regionaal">
+              <td><span class="tag tag-reg">Vlaanderen</span></td>
+              <td><strong>Vlaams minister</strong></td>
+              <td class="num-col amount" data-month="ca. € 21.500" data-year="ca. € 258.000">ca. € 21.500</td>
+              <td class="num-col highlight-col amount" data-month="ca. € 11.000 – € 12.000" data-year="ca. € 132.000 – € 144.000">ca. € 11.000 – € 12.000</td>
+              <td>
+                Inclusief vakantiegeld/eindejaarspremie; aangevuld met € 1.322 netto onkosten- en woontoelage per maand.
+                <a href="https://vrt.be" target="_blank" rel="noopener">VRT NWS</a>
+              </td>
+            </tr>
+            <tr data-level="regionaal">
+              <td><span class="tag tag-reg">Vlaanderen</span></td>
+              <td><strong>Vlaams parlementslid</strong></td>
+              <td class="num-col amount" data-month="ca. € 8.270" data-year="ca. € 99.250">ca. € 8.270</td>
+              <td class="num-col highlight-col amount" data-month="ca. € 6.600 – € 6.900" data-year="ca. € 79.200 – € 82.800">ca. € 6.600 – € 6.900</td>
+              <td>
+                Sinds besparingsplan dec. 2025: 8% ingeleverd op vergoedingen en indexering bevroren.
+                <a href="https://vrt.be" target="_blank" rel="noopener">VRT NWS (dec. 2025)</a>
+              </td>
+            </tr>
+            <tr data-level="regionaal">
+              <td><span class="tag tag-reg">Brussel</span></td>
+              <td><strong>Brussels parlementslid</strong></td>
+              <td class="num-col amount" data-month="ca. € 8.600 – € 9.000" data-year="ca. € 103.200 – € 108.000">ca. € 8.600 – € 9.000</td>
+              <td class="num-col highlight-col amount" data-month="ca. € 6.900 – € 7.200" data-year="ca. € 82.800 – € 86.400">ca. € 6.900 – € 7.200</td>
+              <td>
+                In juli 2025 met 5% verlaagd; komt incl. onkostenvergoeding rond federaal niveau uit.
+                <a href="https://vrt.be" target="_blank" rel="noopener">VRT NWS (juli 2025)</a>
+              </td>
+            </tr>
+            <tr data-level="regionaal">
+              <td><span class="tag tag-reg">Wallonië</span></td>
+              <td><strong>Waals minister(-president)</strong></td>
+              <td class="num-col amount" data-month="ca. € 19.500 – € 20.500" data-year="ca. € 234.000 – € 246.000">ca. € 19.500 – € 20.500</td>
+              <td class="num-col highlight-col amount" data-month="ca. € 10.000 – € 11.000" data-year="ca. € 120.000 – € 132.000">ca. € 10.000 – € 11.000</td>
+              <td>
+                Laagste ministerloon van de drie gewesten; minister-president en ministers ontvangen hetzelfde basisbedrag.
+                <a href="https://forbes.be" target="_blank" rel="noopener">Forbes België</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Sectie 2: Extra's & Voordelen -->
+    <section class="section-block">
+      <div class="section-header">
+        <h2>2. Overzicht van extra's, premies en voordelen</h2>
+        <p class="section-note">Naast de basisbezoldiging ontvangen verkozenen en ministers diverse toeslagen en materiële voordelen.</p>
+      </div>
+
+      <div class="extras-grid">
+        <article class="card extra-card">
+          <h3>Forfaitaire onkostenvergoeding</h3>
+          <p class="extra-amount">€ 2.649,88 / mnd (Federaal) · € 4.950 / mnd (EU)</p>
+          <p>Belastingvrije vergoeding voor secretariaats-, telefoon- en representatiekosten (in de Kamer gelijk aan 28% van de basiswedde).</p>
+          <span class="card-source">Bron: Statuut De Kamer / Europees Parlement</span>
+        </article>
+
+        <article class="card extra-card">
+          <h3>Vakantiegeld &amp; eindejaarspremie</h3>
+          <p class="extra-amount">ca. € 8.536 + € 4.122 bruto / jaar</p>
+          <p>Jaarlijkse premies berekend volgens de regels van het rijkspersoneel. Niet inbegrepen in de maandelijkse basiswedde in de tabel hierboven.</p>
+          <span class="card-source">Bron: Statuut De Kamer (feb. 2026)</span>
+        </article>
+
+        <article class="card extra-card">
+          <h3>Huisvesting &amp; presentiegeld</h3>
+          <p class="extra-amount">€ 1.322 – € 2.693 / mnd (Ministers) · € 350 / dag (EU)</p>
+          <p>Federale ministers ontvangen € 1.923,82 woonvergoeding + € 384,76 à € 769,53 representatie. Europarlementsleden krijgen € 350 per vergaderdag.</p>
+          <span class="card-source">Bron: Omzendbrief Kanselarij / Europees Parlement</span>
+        </article>
+
+        <article class="card extra-card">
+          <h3>Bijzondere parlementaire functies</h3>
+          <p class="extra-amount">Variabele functietoeslag + extra onkosten</p>
+          <p>Ondervoorzitters, quaestoren, fractieleiders en commissievoorzitters krijgen een extra maandvergoeding. De Kamervoorzitter krijgt sinds 2012 geen extra toeslag meer.</p>
+          <span class="card-source">Bron: De Kamer van Volksvertegenwoordigers</span>
+        </article>
+
+        <article class="card extra-card">
+          <h3>Mobiliteit &amp; reiskosten</h3>
+          <p class="extra-amount">Dienstwagen / vrij openbaar vervoer / 1e klas</p>
+          <p>Ministers hebben een dienstwagen met chauffeur. Parlementsleden reizen gratis met NMBS, De Lijn, MIVB en TEC; EP-leden krijgen 1e klas trein- of vliegtickets.</p>
+          <span class="card-source">Bron: De Kamer / Europees Parlement</span>
+        </article>
+
+        <article class="card extra-card">
+          <h3>Pensioen &amp; uittredingsvergoeding</h3>
+          <p class="extra-amount">Pensioenplafond € 8.291,60 bruto / mnd (2026)</p>
+          <p>Overgangsvergoeding bij niet-herverkiezing (tot max. 24 maanden, in Vlaanderen eind 2025 beperkt). Politieke pensioenen vallen onder het Wijninckx-plafond.</p>
+          <span class="card-source">Bron: VRT NWS / Federale Pensioendienst (2026)</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sectie 3: Cumulatieplafond -->
+    <section class="card section-block">
+      <div class="section-header">
+        <h2>3. Wettelijk cumulatieplafond (2026)</h2>
+        <p class="section-note">
+          Een parlementslid mag zijn mandaat combineren met maximaal één bezoldigd uitvoerend lokaal mandaat (burgemeester of schepen) of andere publieke mandaten, begrensd op <strong>150% van de parlementaire vergoeding</strong>.
+        </p>
+      </div>
+
+      <div class="cumul-visual">
+        <div class="cumul-bar-labels">
+          <span>100% Basiswedde parlementslid</span>
+          <span>+ Max. 50% uit andere publieke mandaten</span>
+        </div>
+        <div class="cumul-bar">
+          <div class="cumul-base">100% (€ 158.277 / jr incl. functies)</div>
+          <div class="cumul-extra">+ 50% (€ 79.138,49 / jr)</div>
+        </div>
+        <div class="cumul-total">
+          Totaal wettelijk plafond 2026: <strong>€ 237.415 bruto / jaar</strong> (€ 19.785 bruto / maand)
+        </div>
+      </div>
+
+      <ul class="cumul-rules">
+        <li><strong>Exacte grens voor bijverdiensten (2026):</strong> Volgens de publicatie in het Belgisch Staatsblad van 30 januari 2026 (index 2,1223) mogen leden van wetgevende assemblees maximaal <strong>€ 79.138,49 bruto per jaar</strong> (€ 6.594,87/maand) bijverdienen uit andere openbare mandaten.</li>
+        <li><strong>Europees Parlement:</strong> Een mandaat in het Europees Parlement is onverenigbaar met een federaal, regionaal of uitvoerend lokaal mandaat.</li>
+        <li><strong>Partijregels &amp; privé-inkomsten:</strong> Zuivere privé-inkomsten vallen buiten het plafond. Diverse partijen (o.a. MR, PS, Les Engagés en PVDA) verbieden cumulatie in hun eigen statuten of romen een deel van het loon af voor de partijkas.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        <strong>Bronnen:</strong> Statuut van het lid van de Kamer van Volksvertegenwoordigers (feb. 2026), Europees Parlement, Vlaanderen.be (inkomstengrens 2026), Hoeveelkost.be, Forbes België, De Morgen, De Standaard en VRT NWS. Individuele mandaten zijn raadpleegbaar via <a href="https://cumuleo.be" target="_blank" rel="noopener">Cumuleo.be</a>.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
